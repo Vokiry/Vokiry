@@ -1,5 +1,5 @@
-<!-- README.md - Vokiry's Profile -->
-<!-- Made with love on Linux -->
+<!-- The hell r u doin here -->
+<!-- u r not supposed to see this! -->
 
 <div align="center">
 
@@ -14,35 +14,6 @@
 
 <br>
 
-**Student | Linux Enthusiast | CLI Lover**
+**Simplicity is the ultimate sophistication.**
 
 <br>
-
-```
-+---------------------------------------------------------------+
-|  $ whoami                                                     |
-|  > Vokiry                                                     |
-|                                                               |
-|  $ echo $MOTIVATION                                           |
-|  > "Simplicity is the ultimate sophistication."               |
-+---------------------------------------------------------------+
-```
----
-
-<div align="center">
-
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=Vokiry&theme=github-dark-dimmed&hide_border=true&color=00CED1&line=00CED1&point=58A6FF&area=true&area_color=00CED1&bg_color=0D1117)
-
-</div>
-
----
-
-## 🏆 Trophies
-
-<div align="center">
-
-[![Trophy](https://github-profile-trophy.vercel.app/?username=Vokiry&theme=dracula&column=8&no-frame=true&no-bg=true&margin-w=4)](https://github.com/Vokiry)
-
-</div>
-
----
